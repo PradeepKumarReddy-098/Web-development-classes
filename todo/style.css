@@ -61,3 +61,12 @@ button {
 .delete-btn {
     background-color: rgb(228, 144, 144);
 }
+
+.task-complected {
+    text-decoration: line-through;
+}
+
+.dark-mode {
+    background-color: #000;
+    color: #fff;
+}
