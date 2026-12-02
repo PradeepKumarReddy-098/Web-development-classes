@@ -7,8 +7,6 @@ const rootContainer = document.querySelector(".container");
 const body = document.querySelector("body");
 let taskListArray = [];
 
-totalTasks.textContent = `Total tasks: ${taskListArray.length}`;
-
 function toggleTask(id) {
   taskListArray = taskListArray.map((task) =>
     task.id === id ? { ...task, isCompleted: !task.isCompleted } : task,
@@ -53,6 +51,7 @@ function displayTaskList() {
     // taskItem.textContent = `${task.id}. ${task.taskText}`;
     // taskList.appendChild(taskItem);
   }
+  totalTasks.textContent = `Total tasks: ${taskListArray.length}`;
 }
 
 taskForm.addEventListener("submit", (event) => {
@@ -87,3 +86,6 @@ themBtn.addEventListener("click", () => {
   //   body.classList.remove("dark-mode");
   // }
 });
+
+localStorage.setItem("username", "John");
+localStorage.setItem("age", 20);
