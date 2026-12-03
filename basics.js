@@ -3,7 +3,7 @@
 // a = "abc";
 // a = true;
 
-//Primitive Data Types
+// Primitive Data Types
 
 let a = 20;
 let b = 30;
