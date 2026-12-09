@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Master</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+
+    <!-- Screen 1: Start -->
+    <section id="start-screen" class="screen">
+      <h1>Quiz Master</h1>
+      <p class="subtitle">10 questions. 15 seconds each. How many can you get right?</p>
+      <p class="high-score">High score: <span id="start-high-score">0</span></p>
+      <button id="start-btn" class="main-btn">Start Quiz</button>
+    </section>
+
+    <!-- Screen 2: Question -->
+    <section id="question-screen" class="screen hidden">
+      <div class="quiz-header">
+        <span>Question <span id="question-number">1/10</span></span>
+        <span class="timer-box">Time: <span id="timer">15</span></span>
+      </div>
+      <h2 id="question-text">Question goes here</h2>
+      <div id="answers">
+        <button class="answer-btn">Answer 1</button>
+        <button class="answer-btn">Answer 2</button>
+        <button class="answer-btn">Answer 3</button>
+        <button class="answer-btn">Answer 4</button>
+      </div>
+    </section>
+
+    <!-- Screen 3: Result -->
+    <section id="result-screen" class="screen hidden">
+      <h1>Quiz Complete!</h1>
+      <p class="final-score">Your score: <span id="final-score">0</span>/10</p>
+      <p id="new-record" class="new-record hidden">New high score!</p>
+      <p class="high-score">High score: <span id="result-high-score">0</span></p>
+      <button id="play-again-btn" class="main-btn">Play Again</button>
+    </section>
+
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
